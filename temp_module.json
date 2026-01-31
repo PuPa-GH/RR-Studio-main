@@ -1,0 +1,643 @@
+{
+  "id": "a81e3bad-14cf-452b-98a4-b25a14a7808d",
+  "title": "Nodal assessment",
+  "features": [
+    {
+      "id": "ad37cfc9-da0c-4db5-a795-3a154ef6dcf6",
+      "label": "Nodal Assessment",
+      "type": "checkbox",
+      "options": [
+        {
+          "id": "55f85c36-406c-4a5e-b99b-5bce64402644",
+          "label": "No metastatic nodes present",
+          "value": "no_metastatic_nodes_present",
+          "stageTag": "",
+          "reportText": "No suspicious nodes are present.",
+          "subFeatures": []
+        },
+        {
+          "id": "6994f7c3-9343-422a-8784-9b114843b5a6",
+          "label": "Metastatic",
+          "value": "metastatic",
+          "stageTag": "",
+          "subFeatures": [
+            {
+              "id": "7fe331fe-101d-4132-83cf-60f157e3118b",
+              "label": "",
+              "type": "checkbox",
+              "parentId": "27358723-7bf9-4206-95d8-7805f3e0c651",
+              "parentOptionId": "1825cba3-65e6-4d96-aa13-c75b8362eb29",
+              "options": [
+                {
+                  "id": "744eb1b6-2057-4935-a476-e6ae0b4e682f",
+                  "label": "Right",
+                  "value": "right",
+                  "stageTag": "",
+                  "subFeatures": [
+                    {
+                      "id": "9b82289d-a6d6-44a6-b651-7a9275ea2f9a",
+                      "label": "",
+                      "type": "checkbox",
+                      "parentId": "7239d220-572b-4ffc-9785-4454c2949566",
+                      "parentOptionId": "77353d8f-9b1b-477b-8b44-13a4ba76da65",
+                      "options": [
+                        {
+                          "id": "f7600915-3251-42e7-8105-62b8e2c41691",
+                          "label": "Ia",
+                          "value": "ia",
+                          "stageTag": "",
+                          "subFeatures": [
+                            {
+                              "id": "46582faf-dae2-4fb4-aeed-de536d9946ce",
+                              "label": "",
+                              "type": "text",
+                              "parentId": "a96c3bfe-c787-4f2f-8485-9d38ff805449",
+                              "parentOptionId": "6a4cfc0e-bd05-4f3f-a97c-ed1e2263ea08"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "ae12d680-bdfb-424c-96d1-d17056daced5",
+                          "label": "Ib",
+                          "value": "ib",
+                          "stageTag": "",
+                          "subFeatures": [
+                            {
+                              "id": "0dd4ab8a-c0d8-452f-88ca-915fa02f1c03",
+                              "label": "",
+                              "type": "text",
+                              "parentId": "a96c3bfe-c787-4f2f-8485-9d38ff805449",
+                              "parentOptionId": "c9d61ffd-6939-4fbc-b36d-62e519512772"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "ab145c00-fa44-4a7d-94a3-05db480e5286",
+                          "label": "II",
+                          "value": "ii",
+                          "stageTag": "",
+                          "subFeatures": [
+                            {
+                              "id": "f88f63d6-0ab1-4018-bca1-25087e8a1469",
+                              "label": "",
+                              "type": "text",
+                              "parentId": "a96c3bfe-c787-4f2f-8485-9d38ff805449",
+                              "parentOptionId": "efd11ac2-a6d8-49c6-8a88-925f59489beb"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "cd88012a-fb3f-469f-8663-d86b758ae3ae",
+                          "label": "III",
+                          "value": "iii",
+                          "stageTag": "",
+                          "subFeatures": [
+                            {
+                              "id": "f03f6736-df8f-45d6-a0d3-584d312b1614",
+                              "label": "",
+                              "type": "text",
+                              "parentId": "a96c3bfe-c787-4f2f-8485-9d38ff805449",
+                              "parentOptionId": "5b7b649e-7f66-47a3-a56e-86f8d69c97df"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "092a1be4-63f4-462b-8fce-e6a2a1571e93",
+                          "label": "IV",
+                          "value": "iv",
+                          "stageTag": "",
+                          "subFeatures": [
+                            {
+                              "id": "369c3c63-b3d6-47b0-bf65-10b283357527",
+                              "label": "",
+                              "type": "text",
+                              "parentId": "a96c3bfe-c787-4f2f-8485-9d38ff805449",
+                              "parentOptionId": "35ca5757-15c9-47e6-95f8-825ed070f428"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "7edc6e39-94d4-486a-a80a-9c8bbc701e1d",
+                          "label": "V",
+                          "value": "v",
+                          "stageTag": "",
+                          "subFeatures": [
+                            {
+                              "id": "d04f3106-d4e3-4194-8ee0-c0642f4e0bb7",
+                              "label": "",
+                              "type": "text",
+                              "parentId": "a96c3bfe-c787-4f2f-8485-9d38ff805449",
+                              "parentOptionId": "b8fcfdf7-7ddb-4a91-a818-141147f0401d"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "9b63c017-4f58-471d-b78e-a1a06252ec37",
+                          "label": "VI",
+                          "value": "vi",
+                          "stageTag": "",
+                          "subFeatures": [
+                            {
+                              "id": "28484bf5-2c27-47b3-b731-15985c55fc11",
+                              "label": "",
+                              "type": "text",
+                              "parentId": "0aced2d8-e438-4f04-999f-56eec31cf67b",
+                              "parentOptionId": "47c47891-584c-405d-b01a-3bfaf615bab7"
+                            }
+                          ]
+                        }
+                      ],
+                      "reportFormat": "inline"
+                    }
+                  ]
+                },
+                {
+                  "id": "4b831a95-cf50-4b08-a148-c87793d9bc2d",
+                  "label": "Left",
+                  "value": "left",
+                  "stageTag": "",
+                  "subFeatures": [
+                    {
+                      "id": "c0da3e3a-d487-406f-9d01-bfd280ecd2a5",
+                      "label": "",
+                      "type": "checkbox",
+                      "parentId": "7239d220-572b-4ffc-9785-4454c2949566",
+                      "parentOptionId": "f1cb320e-19ab-43c4-a60f-3ac8bb741721",
+                      "options": [
+                        {
+                          "id": "1c4fff70-f60f-4cde-be5c-4809552f06c1",
+                          "label": "Ia",
+                          "value": "ia",
+                          "stageTag": "",
+                          "subFeatures": [
+                            {
+                              "id": "d97ce14c-8f9d-499e-9791-1e8343a42b01",
+                              "label": "",
+                              "type": "text",
+                              "parentId": "76a74f04-7504-4a15-ac93-fadc1633f491",
+                              "parentOptionId": "906fad8e-b85b-4329-91a6-5159465a495e"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "050214a1-fcce-46a7-8992-0e65fce11330",
+                          "label": "Ib",
+                          "value": "ib",
+                          "stageTag": "",
+                          "subFeatures": [
+                            {
+                              "id": "38d80151-3ca7-4835-a16e-b8a6a3c7a759",
+                              "label": "",
+                              "type": "text",
+                              "parentId": "76a74f04-7504-4a15-ac93-fadc1633f491",
+                              "parentOptionId": "d0719018-8405-4d79-8808-b82e891cea23"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "a81301fa-19c5-4859-a7b2-a12fb1758e73",
+                          "label": "II",
+                          "value": "ii",
+                          "stageTag": "",
+                          "subFeatures": [
+                            {
+                              "id": "a1f75277-8058-4fb4-b293-e8a5626b8319",
+                              "label": "",
+                              "type": "text",
+                              "parentId": "76a74f04-7504-4a15-ac93-fadc1633f491",
+                              "parentOptionId": "b38d00f9-6de0-4c92-b124-3066c8542463"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "98234263-9b7b-4eb1-8b36-dc64f93b9844",
+                          "label": "III",
+                          "value": "iii",
+                          "stageTag": "",
+                          "subFeatures": [
+                            {
+                              "id": "216b575c-b964-4bb5-9aa0-71a1e83c3699",
+                              "label": "",
+                              "type": "text",
+                              "parentId": "76a74f04-7504-4a15-ac93-fadc1633f491",
+                              "parentOptionId": "c7a1447d-649a-4607-a5c5-6a502865cdbf"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "661e8c66-e137-4ea7-ab2b-5c2b5ca9f1cd",
+                          "label": "IV",
+                          "value": "iv",
+                          "stageTag": "",
+                          "subFeatures": [
+                            {
+                              "id": "67f7237b-a3c4-44b6-a11a-41df9fc49ca5",
+                              "label": "",
+                              "type": "text",
+                              "parentId": "76a74f04-7504-4a15-ac93-fadc1633f491",
+                              "parentOptionId": "764a1544-970f-4429-86e5-648e0cbd81b9"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "89847b22-fe3a-4ba5-96f2-edf77fd26625",
+                          "label": "V",
+                          "value": "v",
+                          "stageTag": "",
+                          "subFeatures": [
+                            {
+                              "id": "1a622424-8c40-41d0-a37d-c9ae7bba205d",
+                              "label": "",
+                              "type": "text",
+                              "parentId": "76a74f04-7504-4a15-ac93-fadc1633f491",
+                              "parentOptionId": "da1d479c-0804-40f7-825b-e5ea4a837ed9"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "f4261355-2451-4c07-8ec9-a9a540a768ca",
+                          "label": "VI",
+                          "value": "vi",
+                          "stageTag": "",
+                          "subFeatures": [
+                            {
+                              "id": "7724d3f7-6a1c-4f00-b00f-be7f5d72c79d",
+                              "label": "",
+                              "type": "text",
+                              "parentId": "9eaf48f8-e912-4035-8a16-661a82524532",
+                              "parentOptionId": "6475c1a1-1e64-4b18-999d-cc42c94882f5"
+                            }
+                          ]
+                        }
+                      ],
+                      "reportFormat": "semicolon"
+                    }
+                  ]
+                }
+              ],
+              "reportFormat": "stacked"
+            }
+          ]
+        },
+        {
+          "id": "cf135ae0-14bf-4701-8979-bb63a15b4e57",
+          "label": "Indeterminate",
+          "value": "indeterminate",
+          "stageTag": "",
+          "subFeatures": [
+            {
+              "id": "7519ad11-0908-4b1a-8f08-f427f8b781c0",
+              "label": "",
+              "type": "checkbox",
+              "parentId": "27358723-7bf9-4206-95d8-7805f3e0c651",
+              "parentOptionId": "279fb8ee-a17e-4b4a-8820-8fbcfe2aa3f9",
+              "options": [
+                {
+                  "id": "78f35d7a-d961-4d4c-b423-bfc33abb31e7",
+                  "label": "Right",
+                  "value": "right",
+                  "stageTag": "",
+                  "subFeatures": [
+                    {
+                      "id": "10ab3abe-1619-443a-887a-0b05e821dc20",
+                      "label": "",
+                      "type": "checkbox",
+                      "parentId": "497bcfcf-9887-4c72-a141-f68984cb36c0",
+                      "parentOptionId": "ed589e76-f30b-43dc-ad06-2c8d1fe16a33",
+                      "options": [
+                        {
+                          "id": "5d2ff743-b169-40c5-9bfc-83c7efc7222e",
+                          "label": "Ia",
+                          "value": "ia",
+                          "stageTag": "",
+                          "subFeatures": [
+                            {
+                              "id": "2fbae16e-1f27-44bf-b3c2-dcc3adf9506c",
+                              "label": "",
+                              "type": "text",
+                              "parentId": "230b1f0d-e975-4fed-adff-235baa9cceb4",
+                              "parentOptionId": "b24d63b9-e15b-46fd-92c6-a6167bf0bff8"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "42dda523-815f-457a-a450-6f89c8cc4b63",
+                          "label": "Ib",
+                          "value": "ib",
+                          "stageTag": "",
+                          "subFeatures": [
+                            {
+                              "id": "95731990-40c0-4f32-bbd7-94ef636ca86b",
+                              "label": "",
+                              "type": "text",
+                              "parentId": "230b1f0d-e975-4fed-adff-235baa9cceb4",
+                              "parentOptionId": "c4b5635a-e231-42e4-95e5-e38506cf85f5"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "ffd209f0-9c80-4b35-aefc-f7fb08f22d4a",
+                          "label": "II",
+                          "value": "ii",
+                          "stageTag": "",
+                          "subFeatures": [
+                            {
+                              "id": "f6a34a32-fc74-4f31-a83b-78a1b850d2d9",
+                              "label": "",
+                              "type": "text",
+                              "parentId": "230b1f0d-e975-4fed-adff-235baa9cceb4",
+                              "parentOptionId": "62a99903-80d3-4911-9bb1-0343c87b313e"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "30edb0f8-2c66-4a2f-9619-49c5dff77c7b",
+                          "label": "III",
+                          "value": "iii",
+                          "stageTag": "",
+                          "subFeatures": [
+                            {
+                              "id": "064eabd4-f5da-4c71-b6af-7768a629a6af",
+                              "label": "",
+                              "type": "text",
+                              "parentId": "230b1f0d-e975-4fed-adff-235baa9cceb4",
+                              "parentOptionId": "f9ba08ea-1ae4-4ecd-aad3-062bcd20892a"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "3d2503e3-0554-487c-a148-16125df3811c",
+                          "label": "IV",
+                          "value": "iv",
+                          "stageTag": "",
+                          "subFeatures": [
+                            {
+                              "id": "397fe396-5067-4d30-815e-66c9203c8443",
+                              "label": "",
+                              "type": "text",
+                              "parentId": "230b1f0d-e975-4fed-adff-235baa9cceb4",
+                              "parentOptionId": "20e93f53-ebd7-4796-8c81-b30c1cc01305"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "662e68f4-e41a-4c92-a56a-4dea891580d3",
+                          "label": "V",
+                          "value": "v",
+                          "stageTag": "",
+                          "subFeatures": [
+                            {
+                              "id": "2d913e6a-a2dc-4fcf-9cb4-f7a71af55434",
+                              "label": "",
+                              "type": "text",
+                              "parentId": "230b1f0d-e975-4fed-adff-235baa9cceb4",
+                              "parentOptionId": "48b46ecb-0140-4489-82be-86ed5ebed51c"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "2fb1d333-6b9f-4bc0-8b3d-e30a0382e16c",
+                          "label": "VI",
+                          "value": "vi",
+                          "stageTag": "",
+                          "subFeatures": [
+                            {
+                              "id": "013eb57e-da86-40ab-8f9c-eedfdb4328bd",
+                              "label": "",
+                              "type": "text",
+                              "parentId": "1b94d6bf-5e16-4df3-9baf-a48489f0b588",
+                              "parentOptionId": "dea089c7-01f9-4760-a901-d80bcb362726"
+                            }
+                          ]
+                        }
+                      ],
+                      "reportFormat": "stacked"
+                    }
+                  ]
+                },
+                {
+                  "id": "63fd7072-4fc1-4cb8-b17f-95e0e45c2521",
+                  "label": "Left",
+                  "value": "left",
+                  "stageTag": "",
+                  "subFeatures": [
+                    {
+                      "id": "6f3a0182-6779-43ea-a0fa-21700d52d4f0",
+                      "label": "",
+                      "type": "checkbox",
+                      "parentId": "497bcfcf-9887-4c72-a141-f68984cb36c0",
+                      "parentOptionId": "2d2cfea6-79b7-43e5-8a7b-f44457cf47d1",
+                      "options": [
+                        {
+                          "id": "8908ac2b-a424-48ca-801f-6a6e4b0ff427",
+                          "label": "Ia",
+                          "value": "ia",
+                          "stageTag": "",
+                          "subFeatures": [
+                            {
+                              "id": "4edddba0-4a2d-44aa-8eb1-c7ca952d2e5a",
+                              "label": "",
+                              "type": "text",
+                              "parentId": "413167ae-23b0-495d-a1d2-2db69901f554",
+                              "parentOptionId": "e1b1de67-e98e-497b-8569-659836e5256b"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "01191c6b-505d-4473-8c74-48fe32697634",
+                          "label": "Ib",
+                          "value": "ib",
+                          "stageTag": "",
+                          "subFeatures": [
+                            {
+                              "id": "0e7a40fa-3f89-4706-8104-1adc50d392e5",
+                              "label": "",
+                              "type": "text",
+                              "parentId": "413167ae-23b0-495d-a1d2-2db69901f554",
+                              "parentOptionId": "9c2731b9-3a78-49a0-a730-1e2d677b82cc"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "4ebfc730-7a41-44d8-8368-f32bf4cb1aa8",
+                          "label": "II",
+                          "value": "ii",
+                          "stageTag": "",
+                          "subFeatures": [
+                            {
+                              "id": "a3bb96cc-4fbb-43b4-aefb-dcc56d0c5db5",
+                              "label": "",
+                              "type": "text",
+                              "parentId": "413167ae-23b0-495d-a1d2-2db69901f554",
+                              "parentOptionId": "5c05f4d9-e47c-43f7-ac74-38f470f5a787"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "2eba95e6-cc85-4ae0-b954-56d75e60151f",
+                          "label": "III",
+                          "value": "iii",
+                          "stageTag": "",
+                          "subFeatures": [
+                            {
+                              "id": "2d8d73dc-7331-43fc-af8e-55d6c1d34922",
+                              "label": "",
+                              "type": "text",
+                              "parentId": "413167ae-23b0-495d-a1d2-2db69901f554",
+                              "parentOptionId": "59213e6a-a28c-42ff-8433-d0f799613e91"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "a824450a-7e49-4de8-a073-38e513454bff",
+                          "label": "IV",
+                          "value": "iv",
+                          "stageTag": "",
+                          "subFeatures": [
+                            {
+                              "id": "8aa09aed-9de5-4005-8e17-594fedb195ef",
+                              "label": "",
+                              "type": "text",
+                              "parentId": "413167ae-23b0-495d-a1d2-2db69901f554",
+                              "parentOptionId": "498f21a8-0ee9-4f70-b093-8c45e016b45e"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "d6575e78-a739-4078-aeda-5bea471f567e",
+                          "label": "V",
+                          "value": "v",
+                          "stageTag": "",
+                          "subFeatures": [
+                            {
+                              "id": "cd875ecf-98e9-4235-8fdc-256b95402c0a",
+                              "label": "",
+                              "type": "text",
+                              "parentId": "413167ae-23b0-495d-a1d2-2db69901f554",
+                              "parentOptionId": "04314cab-94e5-496e-85bf-c8a58798bded"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "d50868f6-f1af-4d64-9954-87865d994c71",
+                          "label": "VI",
+                          "value": "vi",
+                          "stageTag": "",
+                          "subFeatures": [
+                            {
+                              "id": "37a22496-0421-4609-8c27-e602114218e2",
+                              "label": "",
+                              "type": "text",
+                              "parentId": "3fb5e6d7-425d-4830-9b6d-c3e955cb4364",
+                              "parentOptionId": "53ba28b0-d06f-4486-9a72-df558e3682f1"
+                            }
+                          ]
+                        }
+                      ],
+                      "reportFormat": "bulleted"
+                    }
+                  ]
+                }
+              ],
+              "reportFormat": "stacked"
+            }
+          ]
+        }
+      ],
+      "optional": false
+    },
+    {
+      "id": "5447fce7-cf24-4e1d-a341-1bbe7d0c6eac",
+      "label": "Nodal staging",
+      "type": "checkbox",
+      "options": [
+        {
+          "id": "fc02369f-f87d-42de-81ed-92d740bf6e0e",
+          "label": "",
+          "value": "",
+          "stageTag": "",
+          "subFeatures": [
+            {
+              "id": "de4cdb38-d6bb-44c6-81e2-f30977de2da4",
+              "label": "",
+              "type": "radio",
+              "parentId": "32e79fb4-4a3c-46fb-aab8-7735c8de24b3",
+              "parentOptionId": "1101689d-b508-46ab-87be-921ca78dc8be",
+              "options": [
+                {
+                  "id": "178cf771-a82d-4e96-983f-ffc24c95692b",
+                  "label": "no nodal metastasis seen ",
+                  "value": "no_nodal_metastasis_seen_",
+                  "stageTag": "N0"
+                },
+                {
+                  "id": "93dc3974-24d8-43b1-bf40-b6876b31c7d6",
+                  "label": "single ipsilateral node, ≤3 cm, and no extranodal extension",
+                  "value": "single_ipsilateral_node,_≤3_cm,_and_no_extranodal_extension",
+                  "stageTag": "N1",
+                  "subFeatures": []
+                },
+                {
+                  "id": "f1d21bd8-eaca-4d71-a13d-bf9d6edf5095",
+                  "label": "single ipsilateral node, >3 cm and ≤6 cm, and extranodal extension",
+                  "value": "single_ipsilateral_node,_>3_cm_and_≤6_cm,_and_extranodal_extension",
+                  "stageTag": "N2a",
+                  "subFeatures": []
+                },
+                {
+                  "id": "34599fe0-d5f3-4601-b5ba-bfc3bef87015",
+                  "label": "multiple ipsilateral nodes, all ≤6 cm, and no extranodal extension",
+                  "value": "multiple_ipsilateral_nodes,_all_≤6_cm,_and_no_extranodal_extension",
+                  "stageTag": "N2b",
+                  "subFeatures": []
+                },
+                {
+                  "id": "e340eef6-827a-451c-be5b-55c405f365ee",
+                  "label": "bilateral nodes, all ≤6 cm, and no extranodal extension",
+                  "value": "bilateral_nodes,_all_≤6_cm,_and_no_extranodal_extension",
+                  "stageTag": "N2c",
+                  "subFeatures": []
+                },
+                {
+                  "id": "a1db5e8d-82ea-4256-9eac-fc252156aff1",
+                  "label": "contralateral nodes, all ≤6 cm, and no extranodal extension",
+                  "value": "contralateral_nodes,_all_≤6_cm,_and_no_extranodal_extension",
+                  "stageTag": "N2c",
+                  "subFeatures": []
+                },
+                {
+                  "id": "21ee8022-01bc-4013-afc1-9366f6bba9a4",
+                  "label": "metastasis in a node, >6 cm, and no extra-nodal extension",
+                  "value": "metastasis_in_a_node,_>6_cm,_and_no_extra-nodal_extension",
+                  "stageTag": "N3a",
+                  "subFeatures": []
+                },
+                {
+                  "id": "3a4f3af1-6a83-4e1b-a8c1-cd6a0ac7e7a0",
+                  "label": "metastasis in a node with extra-nodal extension (any size)",
+                  "value": "metastasis_in_a_node_with_extra-nodal_extension_(any_size)",
+                  "stageTag": "N2b",
+                  "subFeatures": []
+                }
+              ],
+              "layout": "horizontal_stacked"
+            }
+          ]
+        }
+      ],
+      "layout": "default"
+    }
+  ],
+  "category": "Head & Neck",
+  "llmConfig": {
+    "systemInstruction": "N0: no regional node metastases\nN1: metastasis in single ipsilateral node, ≤3 cm, and no extranodal extension (ENE(−))\nN2a: metastasis in single ipsilateral node, >3 cm and ≤6 cm, and ENE(−); or metastasis in single ipsilateral node, ≤3 cm, and ENE(+)\nN2b: metastasis in multiple ipsilateral nodes, all ≤6 cm, and ENE(−)\nN2c: metastasis in bilateral or contralateral nodes, all ≤6 cm, and ENE(−)\nN3a: metastasis in a node, >6 cm, and ENE(−)\nN3b: metastasis in single ipsilateral node, >3 cm, and ENE(+); or multiple ipsilateral, contralateral, or bilateral nodes any with ENE(+); or single contralateral node of any size and ENE(+)\n\nuse this information to give a staging of the lymph nodes,\nexpand the findings from the output of the template",
+    "outputContract": "",
+    "rules": [],
+    "styleGuide": "",
+    "fewShotExamples": []
+  },
+  "parentModuleId": "c6b08f97-a340-49a9-a35f-adeb74b900e9",
+  "tabOrder": 6,
+  "mainCategory": "Oncology",
+  "subCategory": "Head & Neck"
+}

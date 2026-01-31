@@ -1,0 +1,14 @@
+node_modules
+.env
+.DS_Store
+dist
+build
+.next
+.vscode
+.idea
+*.log
+
+# Local Env Files
+.env.local
+**/.env.local
+**/.env

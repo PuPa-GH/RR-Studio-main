@@ -1,0 +1,231 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 214, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+}
+
+/* Force dark mode by default for this app */
+body {
+  color: #f8fafc;
+  background: #0f172a;
+}
+
+/* Custom Scrollbar for a premium feel */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1e293b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Editor & Viewer Styles (TipTap Compatible) */
+.rich-text-content,
+.ql-editor,
+.tiptap {
+  line-height: 1.6;
+}
+
+.rich-text-content h1,
+.tiptap h1 {
+  font-size: 2em;
+  font-weight: 800;
+  margin-bottom: 0.5em;
+  color: inherit;
+}
+
+.rich-text-content h2,
+.tiptap h2 {
+  font-size: 1.5em;
+  font-weight: 700;
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+  color: inherit;
+}
+
+/* Image Styles */
+.tiptap img,
+.ql-editor img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  display: inline-block;
+  margin: 1rem 0;
+}
+
+/* Image Alignment */
+.tiptap img[style*="text-align: center"],
+.ql-editor img[style*="text-align: center"] {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.tiptap img[style*="text-align: right"],
+.ql-editor img[style*="text-align: right"] {
+  display: block;
+  margin-left: auto;
+  margin-right: 0;
+}
+
+/* Table Styles - Universal */
+table {
+  border-collapse: collapse;
+  table-layout: auto;
+  width: 100%;
+  margin: 1.5rem 0;
+  overflow: hidden;
+}
+
+/* TipTap Specific Table Styles (for both Editor and Viewer) */
+.tiptap {
+  overflow-x: auto !important;
+  max-width: 100% !important;
+}
+
+.tiptap table,
+.prose table {
+  table-layout: fixed !important;
+  width: auto !important;
+  min-width: 1px !important;
+  max-width: none !important;
+  border-collapse: collapse !important;
+  margin: 1.5rem 0 !important;
+}
+
+.tiptap table td,
+.tiptap table th {
+  min-width: 40px !important;
+  border: 1px solid #cbd5e1 !important;
+  padding: 8px 12px !important;
+  vertical-align: top;
+  box-sizing: border-box;
+  position: relative;
+  word-break: normal !important;
+}
+
+
+
+
+.tiptap table th {
+  background-color: #f1f5f9;
+  font-weight: 700;
+  text-align: left;
+}
+
+/* Force column widths from col tags */
+.tiptap table colgroup {
+  display: table-column-group !important;
+}
+
+.tiptap table col {
+  display: table-column !important;
+  min-width: 40px;
+}
+
+/* Reset Tailwind prose table styles if they conflict */
+.tiptap.prose table {
+  table-layout: fixed !important;
+}
+
+.tiptap.prose table thead th,
+.tiptap.prose table tbody td {
+  padding: 8px 12px !important;
+  border: 1px solid #cbd5e1 !important;
+}
+
+.tiptap table .column-resize-handle {
+  position: absolute;
+  right: -2px;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  z-index: 20;
+  pointer-events: none;
+}
+
+.tiptap table .selectedCell:after {
+  z-index: 2;
+  position: absolute;
+  content: "";
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  background: rgba(47, 111, 219, 0.1);
+  pointer-events: none;
+}
+
+/* Table Alignment */
+.tiptap table[style*="text-align: center"] {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.tiptap table[style*="text-align: right"] {
+  margin-left: auto !important;
+  margin-right: 0 !important;
+}
+
+
+
+/* List Styles */
+.tiptap ul,
+.ql-editor ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin: 1rem 0;
+}
+
+.tiptap ol,
+.ql-editor ol {
+  list-style-type: decimal;
+  padding-left: 1.5rem;
+  margin: 1rem 0;
+}
+
+/* Custom Scrollbar for Light Themes */
+.custom-scrollbar-light::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar-light::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+.custom-scrollbar-light::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+.custom-scrollbar-light::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Global Whitespace Preservation */
+.ql-editor,
+.tiptap {
+  white-space: pre-wrap !important;
+}

@@ -1,0 +1,9 @@
+{
+    "ignore": [
+        "db.json",
+        "uploads/*",
+        "temp_*",
+        "*.backup",
+        "*.log"
+    ]
+}

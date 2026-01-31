@@ -1,0 +1,361 @@
+{
+  "id": "667abfc2-742f-41d7-ac37-289822c69320",
+  "title": "Nodal assessment",
+  "features": [
+    {
+      "id": "d6df7945-c186-486c-816e-bfb371305d46",
+      "label": "Right side",
+      "type": "radio",
+      "options": [
+        {
+          "id": "f982acc1-c3c4-40b6-aca8-db404c56e38e",
+          "label": "Unremarkable",
+          "value": "unremarkable",
+          "stageTag": ""
+        },
+        {
+          "id": "5643b0a8-1369-4224-a327-3bb03a3f0f53",
+          "label": "Remarkable",
+          "value": "remarkable",
+          "stageTag": "",
+          "subFeatures": [
+            {
+              "id": "fd98bff4-c85f-4b79-abd1-a946b1f1c846",
+              "label": "Metastatic",
+              "type": "checkbox",
+              "parentId": "d6df7945-c186-486c-816e-bfb371305d46",
+              "parentOptionId": "5643b0a8-1369-4224-a327-3bb03a3f0f53",
+              "subFeatures": [
+                {
+                  "id": "5170fe23-b226-4a51-b103-d7898bafeb21",
+                  "label": "Ia",
+                  "type": "text",
+                  "parentId": "fd98bff4-c85f-4b79-abd1-a946b1f1c846"
+                },
+                {
+                  "id": "23c31e4a-ae30-4343-9d95-4893765290cf",
+                  "label": "Ib",
+                  "type": "text",
+                  "parentId": "fd98bff4-c85f-4b79-abd1-a946b1f1c846"
+                },
+                {
+                  "id": "0cce5e6a-ecd6-44a2-b3a4-c2d60af749df",
+                  "label": "II",
+                  "type": "text",
+                  "parentId": "fd98bff4-c85f-4b79-abd1-a946b1f1c846"
+                },
+                {
+                  "id": "fc333da1-212e-46d6-a629-2b8bdf570a39",
+                  "label": "III",
+                  "type": "text",
+                  "parentId": "fd98bff4-c85f-4b79-abd1-a946b1f1c846"
+                },
+                {
+                  "id": "197cce63-1b03-44e5-b5a5-481af9d19fed",
+                  "label": "IV",
+                  "type": "text",
+                  "parentId": "fd98bff4-c85f-4b79-abd1-a946b1f1c846"
+                },
+                {
+                  "id": "98a3af8a-d07f-4641-adb8-a61237539246",
+                  "label": "V",
+                  "type": "text",
+                  "parentId": "fd98bff4-c85f-4b79-abd1-a946b1f1c846"
+                },
+                {
+                  "id": "d238e280-7e72-4976-b14c-7f4028ce1692",
+                  "label": "VI",
+                  "type": "text",
+                  "parentId": "fd98bff4-c85f-4b79-abd1-a946b1f1c846"
+                }
+              ],
+              "reportFormat": "stacked",
+              "layout": "compact"
+            },
+            {
+              "id": "c1401455-356b-4316-865f-da539682d66c",
+              "label": "Indeterminate",
+              "type": "checkbox",
+              "parentId": "d6df7945-c186-486c-816e-bfb371305d46",
+              "parentOptionId": "5643b0a8-1369-4224-a327-3bb03a3f0f53",
+              "subFeatures": [
+                {
+                  "id": "361d2932-502b-4045-8b26-1ceda9e4e691",
+                  "label": "Ia",
+                  "type": "text",
+                  "parentId": "c1401455-356b-4316-865f-da539682d66c"
+                },
+                {
+                  "id": "c19b3f21-00b6-46db-8e8d-de663b372d4d",
+                  "label": "Ib",
+                  "type": "text",
+                  "parentId": "c1401455-356b-4316-865f-da539682d66c"
+                },
+                {
+                  "id": "ff13a502-35e0-46d1-9e6e-bbb903f65df4",
+                  "label": "II",
+                  "type": "text",
+                  "parentId": "c1401455-356b-4316-865f-da539682d66c"
+                },
+                {
+                  "id": "581a2bfa-782f-42fb-9664-840e1dc4b7fd",
+                  "label": "III",
+                  "type": "text",
+                  "parentId": "c1401455-356b-4316-865f-da539682d66c"
+                },
+                {
+                  "id": "19e901b1-b41c-4a78-8975-7e86aeaf9ab8",
+                  "label": "IV",
+                  "type": "text",
+                  "parentId": "c1401455-356b-4316-865f-da539682d66c"
+                },
+                {
+                  "id": "ff26a752-171a-448b-ada2-e32c87fd7e89",
+                  "label": "V",
+                  "type": "text",
+                  "parentId": "c1401455-356b-4316-865f-da539682d66c"
+                },
+                {
+                  "id": "c1ca9a96-cbe1-4e94-bd32-cb2de0423683",
+                  "label": "VI",
+                  "type": "text",
+                  "parentId": "c1401455-356b-4316-865f-da539682d66c"
+                }
+              ],
+              "reportFormat": "stacked",
+              "layout": "compact"
+            }
+          ]
+        }
+      ],
+      "optional": false,
+      "subFeatures": [],
+      "layout": "vertical",
+      "reportFormat": "stacked"
+    },
+    {
+      "id": "b8c3d4d8-751c-4a48-9e40-6f4aecfea347",
+      "label": "Left side",
+      "type": "radio",
+      "options": [
+        {
+          "id": "2b739632-6a22-420d-93a6-8d0b87028be6",
+          "label": "Unremarkable",
+          "value": "unremarkable",
+          "stageTag": "",
+          "reportText": "No enlarged lymph nodes on left side."
+        },
+        {
+          "id": "9d536b3d-0a37-4eb8-aa44-6ca418a0c336",
+          "label": "Metastatic",
+          "value": "metastatic",
+          "stageTag": "",
+          "subFeatures": [
+            {
+              "id": "57858935-804b-4319-adbe-8457f6751a42",
+              "label": "Ia",
+              "type": "text",
+              "parentId": "b8c3d4d8-751c-4a48-9e40-6f4aecfea347",
+              "parentOptionId": "9d536b3d-0a37-4eb8-aa44-6ca418a0c336"
+            },
+            {
+              "id": "04b20985-091f-4792-a01e-c84d98745cf3",
+              "label": "Ib",
+              "type": "text",
+              "parentId": "b8c3d4d8-751c-4a48-9e40-6f4aecfea347",
+              "parentOptionId": "9d536b3d-0a37-4eb8-aa44-6ca418a0c336"
+            },
+            {
+              "id": "328881c1-50b3-44ae-bbcf-242b8efcc40b",
+              "label": "II",
+              "type": "text",
+              "parentId": "b8c3d4d8-751c-4a48-9e40-6f4aecfea347",
+              "parentOptionId": "9d536b3d-0a37-4eb8-aa44-6ca418a0c336"
+            },
+            {
+              "id": "9d26f996-fa55-4f15-a0de-4869c742babe",
+              "label": "III",
+              "type": "text",
+              "parentId": "b8c3d4d8-751c-4a48-9e40-6f4aecfea347",
+              "parentOptionId": "9d536b3d-0a37-4eb8-aa44-6ca418a0c336"
+            },
+            {
+              "id": "5163564f-a641-4daf-8be9-4c4b2b30ec7b",
+              "label": "IV",
+              "type": "text",
+              "parentId": "b8c3d4d8-751c-4a48-9e40-6f4aecfea347",
+              "parentOptionId": "9d536b3d-0a37-4eb8-aa44-6ca418a0c336"
+            },
+            {
+              "id": "f6811537-4715-41c8-8676-641784644bc9",
+              "label": "V",
+              "type": "text",
+              "parentId": "b8c3d4d8-751c-4a48-9e40-6f4aecfea347",
+              "parentOptionId": "9d536b3d-0a37-4eb8-aa44-6ca418a0c336"
+            },
+            {
+              "id": "57c35e8d-9682-4d60-b687-730e8a8ec87c",
+              "label": "VI",
+              "type": "text",
+              "parentId": "b8c3d4d8-751c-4a48-9e40-6f4aecfea347",
+              "parentOptionId": "9d536b3d-0a37-4eb8-aa44-6ca418a0c336"
+            }
+          ]
+        },
+        {
+          "id": "5956f524-3c3a-4646-b513-15e2b43ac264",
+          "label": "Suspicious",
+          "value": "suspicious",
+          "stageTag": "",
+          "subFeatures": [
+            {
+              "id": "1acb8fae-a93e-4e34-83bf-b9d97be80339",
+              "label": "Ia",
+              "type": "text",
+              "parentId": "b8c3d4d8-751c-4a48-9e40-6f4aecfea347",
+              "parentOptionId": "5956f524-3c3a-4646-b513-15e2b43ac264"
+            },
+            {
+              "id": "475f041e-ae13-49e4-9c18-8d6734dafbee",
+              "label": "Ib",
+              "type": "text",
+              "parentId": "b8c3d4d8-751c-4a48-9e40-6f4aecfea347",
+              "parentOptionId": "5956f524-3c3a-4646-b513-15e2b43ac264"
+            },
+            {
+              "id": "92c6547a-6747-4980-978e-c522854a4e77",
+              "label": "II",
+              "type": "text",
+              "parentId": "b8c3d4d8-751c-4a48-9e40-6f4aecfea347",
+              "parentOptionId": "5956f524-3c3a-4646-b513-15e2b43ac264"
+            },
+            {
+              "id": "cda1acbc-4594-400f-abc5-33c67d3e459b",
+              "label": "III",
+              "type": "text",
+              "parentId": "b8c3d4d8-751c-4a48-9e40-6f4aecfea347",
+              "parentOptionId": "5956f524-3c3a-4646-b513-15e2b43ac264"
+            },
+            {
+              "id": "7ee0cba7-ecfd-4959-88b9-4b76b5e4096c",
+              "label": "IV",
+              "type": "text",
+              "parentId": "b8c3d4d8-751c-4a48-9e40-6f4aecfea347",
+              "parentOptionId": "5956f524-3c3a-4646-b513-15e2b43ac264"
+            },
+            {
+              "id": "1bb3070b-4bcd-4621-afcb-9b94a5807a03",
+              "label": "V",
+              "type": "text",
+              "parentId": "b8c3d4d8-751c-4a48-9e40-6f4aecfea347",
+              "parentOptionId": "5956f524-3c3a-4646-b513-15e2b43ac264"
+            },
+            {
+              "id": "64f295b5-c504-4d75-a70a-87de5549f358",
+              "label": "VI",
+              "type": "text",
+              "parentId": "b8c3d4d8-751c-4a48-9e40-6f4aecfea347",
+              "parentOptionId": "5956f524-3c3a-4646-b513-15e2b43ac264"
+            }
+          ]
+        }
+      ],
+      "reportFormat": "stacked",
+      "layout": "vertical"
+    },
+    {
+      "id": "fb466bfa-a391-405f-86b7-6fd5c4ee2b31",
+      "label": "Nodal staging",
+      "type": "checkbox",
+      "options": [
+        {
+          "id": "ccfc9614-7ac6-4085-9053-d1c15a99f613",
+          "label": "",
+          "value": "",
+          "stageTag": "",
+          "subFeatures": [
+            {
+              "id": "babb793b-80ff-43da-b9b2-02762a075a2c",
+              "label": "",
+              "type": "radio",
+              "parentId": "32e79fb4-4a3c-46fb-aab8-7735c8de24b3",
+              "parentOptionId": "1101689d-b508-46ab-87be-921ca78dc8be",
+              "options": [
+                {
+                  "id": "fc7f4761-0b4a-431d-9065-d1c7f76bcad0",
+                  "label": "no nodal metastasis seen ",
+                  "value": "no_nodal_metastasis_seen_",
+                  "stageTag": "N0",
+                  "subFeatures": []
+                },
+                {
+                  "id": "29cd1f15-5edd-4a7e-a2a8-69d675590048",
+                  "label": "single ipsilateral node, ≤3 cm, and no extranodal extension",
+                  "value": "single_ipsilateral_node,_≤3_cm,_and_no_extranodal_extension",
+                  "stageTag": "N1",
+                  "subFeatures": []
+                },
+                {
+                  "id": "43de576d-592f-42dd-afe0-414c6ef739a3",
+                  "label": "single ipsilateral node, >3 cm and ≤6 cm, and extranodal extension",
+                  "value": "single_ipsilateral_node,_>3_cm_and_≤6_cm,_and_extranodal_extension",
+                  "stageTag": "N2a",
+                  "subFeatures": []
+                },
+                {
+                  "id": "5eb7101a-c07f-4d00-92ee-8c44b47194ac",
+                  "label": "multiple ipsilateral nodes, all ≤6 cm, and no extranodal extension",
+                  "value": "multiple_ipsilateral_nodes,_all_≤6_cm,_and_no_extranodal_extension",
+                  "stageTag": "N2b",
+                  "subFeatures": []
+                },
+                {
+                  "id": "a3b9bd06-c6ae-448f-aad8-b103a2a518a4",
+                  "label": "bilateral nodes, all ≤6 cm, and no extranodal extension",
+                  "value": "bilateral_nodes,_all_≤6_cm,_and_no_extranodal_extension",
+                  "stageTag": "N2c",
+                  "subFeatures": []
+                },
+                {
+                  "id": "9f21cdb2-127e-4e8f-818e-ca9b67aed2a8",
+                  "label": "contralateral nodes, all ≤6 cm, and no extranodal extension",
+                  "value": "contralateral_nodes,_all_≤6_cm,_and_no_extranodal_extension",
+                  "stageTag": "N2c",
+                  "subFeatures": []
+                },
+                {
+                  "id": "4c1d1a07-8fe3-475c-afac-38c78dbef6a0",
+                  "label": "metastasis in a node, >6 cm, and no extra-nodal extension",
+                  "value": "metastasis_in_a_node,_>6_cm,_and_no_extra-nodal_extension",
+                  "stageTag": "N3a",
+                  "subFeatures": []
+                },
+                {
+                  "id": "04af8b3b-9148-4f94-9f3e-723900e43dca",
+                  "label": "metastasis in a node with extra-nodal extension (any size)",
+                  "value": "metastasis_in_a_node_with_extra-nodal_extension_(any_size)",
+                  "stageTag": "N2b",
+                  "subFeatures": []
+                }
+              ],
+              "layout": "horizontal_stacked"
+            }
+          ]
+        }
+      ],
+      "layout": "default"
+    }
+  ],
+  "category": "Head & Neck",
+  "llmConfig": {
+    "systemInstruction": "N0: no regional node metastases\nN1: metastasis in single ipsilateral node, ≤3 cm, and no extranodal extension (ENE(−))\nN2a: metastasis in single ipsilateral node, >3 cm and ≤6 cm, and ENE(−); or metastasis in single ipsilateral node, ≤3 cm, and ENE(+)\nN2b: metastasis in multiple ipsilateral nodes, all ≤6 cm, and ENE(−)\nN2c: metastasis in bilateral or contralateral nodes, all ≤6 cm, and ENE(−)\nN3a: metastasis in a node, >6 cm, and ENE(−)\nN3b: metastasis in single ipsilateral node, >3 cm, and ENE(+); or multiple ipsilateral, contralateral, or bilateral nodes any with ENE(+); or single contralateral node of any size and ENE(+)\n\nuse this information to give a staging of the lymph nodes,\nexpand the findings from the output of the template",
+    "outputContract": "",
+    "rules": [],
+    "styleGuide": "",
+    "fewShotExamples": []
+  },
+  "parentModuleId": "2b3d224c-383c-4207-9bca-77e24589a245",
+  "tabOrder": 5,
+  "mainCategory": "Oncology",
+  "subCategory": "Head & Neck"
+}

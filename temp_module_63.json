@@ -1,0 +1,451 @@
+{
+  "id": "475d7da2-7451-4873-9674-88ac09fceca9",
+  "title": "Vascular status",
+  "features": [
+    {
+      "id": "66a3ad66-8fb2-4873-91f0-7a7505a00a23",
+      "label": "Common carotid artery",
+      "type": "radio",
+      "options": [],
+      "subFeatures": [
+        {
+          "id": "81ab4644-cd3b-4014-b131-e84af2a0b7bd",
+          "label": "Right",
+          "type": "select",
+          "parentId": "763d46e5-4e14-4456-9a15-11138446ad94",
+          "options": [
+            {
+              "id": "00d2392c-e6fb-46ed-ac4f-cc8fba476c1b",
+              "label": "Unremarkable",
+              "value": "unremarkable",
+              "stageTag": ""
+            },
+            {
+              "id": "51037788-107e-4ac1-a359-00dac07b22af",
+              "label": "Remarkable",
+              "value": "remarkable",
+              "stageTag": "",
+              "subFeatures": [
+                {
+                  "id": "27602a1b-ff8d-4991-b5ad-e3ced637ea11",
+                  "label": "Tumor contact noted",
+                  "type": "text",
+                  "parentId": "81ab4644-cd3b-4014-b131-e84af2a0b7bd",
+                  "parentOptionId": "51037788-107e-4ac1-a359-00dac07b22af"
+                },
+                {
+                  "id": "3f917748-8628-470c-a463-c8656eee2c2e",
+                  "label": "Tumor thrombus seen",
+                  "type": "text",
+                  "parentId": "81ab4644-cd3b-4014-b131-e84af2a0b7bd",
+                  "parentOptionId": "51037788-107e-4ac1-a359-00dac07b22af"
+                },
+                {
+                  "id": "ac97f324-815a-4ba8-bf46-bb097a3af048",
+                  "label": "Metastatic nodal contact seen",
+                  "type": "text",
+                  "parentId": "81ab4644-cd3b-4014-b131-e84af2a0b7bd",
+                  "parentOptionId": "51037788-107e-4ac1-a359-00dac07b22af"
+                },
+                {
+                  "id": "b0726565-f2eb-4f35-9f02-8d0261a7515e",
+                  "label": "Luminal stenosis",
+                  "type": "text",
+                  "parentId": "81ab4644-cd3b-4014-b131-e84af2a0b7bd",
+                  "parentOptionId": "51037788-107e-4ac1-a359-00dac07b22af"
+                }
+              ]
+            }
+          ],
+          "subFeatures": []
+        },
+        {
+          "id": "50166209-a20b-49e0-8bc1-f5cb2c73bc22",
+          "label": "Left",
+          "type": "radio",
+          "parentId": "763d46e5-4e14-4456-9a15-11138446ad94",
+          "subFeatures": [],
+          "options": [
+            {
+              "id": "1b8365f8-fd2f-472f-9839-985382700b6d",
+              "label": "Unremarkable",
+              "value": "unremarkable",
+              "stageTag": ""
+            },
+            {
+              "id": "60ed8ac1-648b-429f-9477-782a1a033ca6",
+              "label": "Remarkable",
+              "value": "remarkable",
+              "stageTag": "",
+              "subFeatures": [
+                {
+                  "id": "b58b9c2b-0ffe-4528-9a8b-dc06a4bd94c2",
+                  "label": "Tumor contact seen",
+                  "type": "text",
+                  "parentId": "50166209-a20b-49e0-8bc1-f5cb2c73bc22",
+                  "parentOptionId": "60ed8ac1-648b-429f-9477-782a1a033ca6"
+                },
+                {
+                  "id": "637ee86c-5e24-42d0-aeba-612ddbaf2fbb",
+                  "label": "Tumor thrombus seen",
+                  "type": "text",
+                  "parentId": "50166209-a20b-49e0-8bc1-f5cb2c73bc22",
+                  "parentOptionId": "60ed8ac1-648b-429f-9477-782a1a033ca6"
+                },
+                {
+                  "id": "25660427-7284-420c-9421-88f85322c230",
+                  "label": "Metastatic nodal contact noted",
+                  "type": "text",
+                  "parentId": "50166209-a20b-49e0-8bc1-f5cb2c73bc22",
+                  "parentOptionId": "60ed8ac1-648b-429f-9477-782a1a033ca6"
+                },
+                {
+                  "id": "2ec2ad06-13df-467a-a16f-4bc08235187c",
+                  "label": "Luminal stenosis",
+                  "type": "text",
+                  "parentId": "50166209-a20b-49e0-8bc1-f5cb2c73bc22",
+                  "parentOptionId": "60ed8ac1-648b-429f-9477-782a1a033ca6"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "layout": "vertical"
+    },
+    {
+      "id": "2b2e9b06-c141-4d77-893a-e1f0599bbdba",
+      "label": "Internal carotid artery",
+      "type": "radio",
+      "options": [],
+      "subFeatures": [
+        {
+          "id": "31214cf7-e110-4c24-9169-0ceb3df5da08",
+          "label": "Right",
+          "type": "select",
+          "parentId": "a82f5571-65a6-4159-906e-1d278349bc50",
+          "options": [
+            {
+              "id": "d53b2e4e-547f-40a5-acd6-81ad94a349ba",
+              "label": "Unremarkable",
+              "value": "unremarkable",
+              "stageTag": ""
+            },
+            {
+              "id": "2c84c2cd-2790-4147-b334-c92c0a36bbe4",
+              "label": "Remarkable",
+              "value": "remarkable",
+              "stageTag": "",
+              "subFeatures": [
+                {
+                  "id": "1803a6f3-29fd-4059-867b-88e39fde914c",
+                  "label": "Tumor contact noted",
+                  "type": "text",
+                  "parentId": "31214cf7-e110-4c24-9169-0ceb3df5da08",
+                  "parentOptionId": "2c84c2cd-2790-4147-b334-c92c0a36bbe4"
+                },
+                {
+                  "id": "07dc8d74-bb54-4568-8a7f-a9df263681f2",
+                  "label": "Tumor thrombus seen",
+                  "type": "text",
+                  "parentId": "31214cf7-e110-4c24-9169-0ceb3df5da08",
+                  "parentOptionId": "2c84c2cd-2790-4147-b334-c92c0a36bbe4"
+                },
+                {
+                  "id": "a2e96b5d-7e5d-44e4-b83f-a48d1d8c4539",
+                  "label": "Metastatic nodal contact seen",
+                  "type": "text",
+                  "parentId": "31214cf7-e110-4c24-9169-0ceb3df5da08",
+                  "parentOptionId": "2c84c2cd-2790-4147-b334-c92c0a36bbe4"
+                },
+                {
+                  "id": "c4762b09-729a-4c1d-9387-35b4dbb5e3a4",
+                  "label": "Luminal stenosis",
+                  "type": "text",
+                  "parentId": "31214cf7-e110-4c24-9169-0ceb3df5da08",
+                  "parentOptionId": "2c84c2cd-2790-4147-b334-c92c0a36bbe4"
+                }
+              ]
+            }
+          ],
+          "subFeatures": []
+        },
+        {
+          "id": "a4f598c3-70f1-4ad9-b5e6-3e5c9bb96891",
+          "label": "Left",
+          "type": "radio",
+          "parentId": "a82f5571-65a6-4159-906e-1d278349bc50",
+          "subFeatures": [],
+          "options": [
+            {
+              "id": "7e92c959-5f86-416b-bebe-fbd3a5c7d8aa",
+              "label": "Unremarkable",
+              "value": "unremarkable",
+              "stageTag": ""
+            },
+            {
+              "id": "94f2a529-a1f8-4fc1-bc75-e93c77d4ae03",
+              "label": "Remarkable",
+              "value": "remarkable",
+              "stageTag": "",
+              "subFeatures": [
+                {
+                  "id": "aff8ec0c-54b1-4df2-aa32-e7c7f6614b2b",
+                  "label": "Tumor contact seen",
+                  "type": "text",
+                  "parentId": "a4f598c3-70f1-4ad9-b5e6-3e5c9bb96891",
+                  "parentOptionId": "94f2a529-a1f8-4fc1-bc75-e93c77d4ae03"
+                },
+                {
+                  "id": "3a7a8638-4ebc-4bcc-9e99-3863a937df5e",
+                  "label": "Tumor thrombus seen",
+                  "type": "text",
+                  "parentId": "a4f598c3-70f1-4ad9-b5e6-3e5c9bb96891",
+                  "parentOptionId": "94f2a529-a1f8-4fc1-bc75-e93c77d4ae03"
+                },
+                {
+                  "id": "cb8bcdf3-60af-4c58-884a-59d8789254ff",
+                  "label": "Metastatic nodal contact noted",
+                  "type": "text",
+                  "parentId": "a4f598c3-70f1-4ad9-b5e6-3e5c9bb96891",
+                  "parentOptionId": "94f2a529-a1f8-4fc1-bc75-e93c77d4ae03"
+                },
+                {
+                  "id": "dc24ffb5-5675-47ec-a399-2849fd1584b3",
+                  "label": "Luminal stenosis",
+                  "type": "text",
+                  "parentId": "a4f598c3-70f1-4ad9-b5e6-3e5c9bb96891",
+                  "parentOptionId": "94f2a529-a1f8-4fc1-bc75-e93c77d4ae03"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c4df7259-04fb-47b3-b62c-c8fa02b524e4",
+      "label": "External carotid artery",
+      "type": "radio",
+      "options": [],
+      "subFeatures": [
+        {
+          "id": "b8481855-56e1-49e5-a626-d42930e1cc3f",
+          "label": "Right",
+          "type": "select",
+          "parentId": "80ed9b0c-62d5-4d53-afe6-0e8ebc50cd4d",
+          "options": [
+            {
+              "id": "6be88a8a-6d0a-45af-acfe-a5211a15511f",
+              "label": "Unremarkable",
+              "value": "unremarkable",
+              "stageTag": ""
+            },
+            {
+              "id": "cca2d678-a6eb-4774-b85e-de5982d1d190",
+              "label": "Remarkable",
+              "value": "remarkable",
+              "stageTag": "",
+              "subFeatures": [
+                {
+                  "id": "b09289a2-ddf5-4717-b79f-444a59d9b8f9",
+                  "label": "Tumor contact noted",
+                  "type": "text",
+                  "parentId": "b8481855-56e1-49e5-a626-d42930e1cc3f",
+                  "parentOptionId": "cca2d678-a6eb-4774-b85e-de5982d1d190"
+                },
+                {
+                  "id": "5ac2a207-8bf8-4f50-a4ac-b0462a5c32d5",
+                  "label": "Tumor thrombus seen",
+                  "type": "text",
+                  "parentId": "b8481855-56e1-49e5-a626-d42930e1cc3f",
+                  "parentOptionId": "cca2d678-a6eb-4774-b85e-de5982d1d190"
+                },
+                {
+                  "id": "b88d4ced-2a83-42bf-b816-76e5754dfe44",
+                  "label": "Metastatic nodal contact seen",
+                  "type": "text",
+                  "parentId": "b8481855-56e1-49e5-a626-d42930e1cc3f",
+                  "parentOptionId": "cca2d678-a6eb-4774-b85e-de5982d1d190"
+                },
+                {
+                  "id": "f4733e30-ed8f-479f-8a25-2ed4a9516f68",
+                  "label": "Luminal stenosis",
+                  "type": "text",
+                  "parentId": "b8481855-56e1-49e5-a626-d42930e1cc3f",
+                  "parentOptionId": "cca2d678-a6eb-4774-b85e-de5982d1d190"
+                }
+              ]
+            }
+          ],
+          "subFeatures": []
+        },
+        {
+          "id": "b87d6d85-d3e2-4600-9a79-5d60cf9fad29",
+          "label": "Left",
+          "type": "radio",
+          "parentId": "80ed9b0c-62d5-4d53-afe6-0e8ebc50cd4d",
+          "subFeatures": [],
+          "options": [
+            {
+              "id": "3cd57f1b-99e8-4b5a-b830-8547d084f346",
+              "label": "Unremarkable",
+              "value": "unremarkable",
+              "stageTag": ""
+            },
+            {
+              "id": "30f76327-c017-46c9-92ec-ca5239e2a735",
+              "label": "Remarkable",
+              "value": "remarkable",
+              "stageTag": "",
+              "subFeatures": [
+                {
+                  "id": "6aca0b55-897b-4640-9fee-bd29ff8154e4",
+                  "label": "Tumor contact seen",
+                  "type": "text",
+                  "parentId": "b87d6d85-d3e2-4600-9a79-5d60cf9fad29",
+                  "parentOptionId": "30f76327-c017-46c9-92ec-ca5239e2a735"
+                },
+                {
+                  "id": "96f86214-3cf2-42d7-9b8f-171f6ea413d5",
+                  "label": "Tumor thrombus seen",
+                  "type": "text",
+                  "parentId": "b87d6d85-d3e2-4600-9a79-5d60cf9fad29",
+                  "parentOptionId": "30f76327-c017-46c9-92ec-ca5239e2a735"
+                },
+                {
+                  "id": "8fe46a2e-e185-4f2a-a349-fbe077370222",
+                  "label": "Metastatic nodal contact noted",
+                  "type": "text",
+                  "parentId": "b87d6d85-d3e2-4600-9a79-5d60cf9fad29",
+                  "parentOptionId": "30f76327-c017-46c9-92ec-ca5239e2a735"
+                },
+                {
+                  "id": "18599377-fcd4-498b-8735-3eebfd1e6a60",
+                  "label": "Luminal stenosis",
+                  "type": "text",
+                  "parentId": "b87d6d85-d3e2-4600-9a79-5d60cf9fad29",
+                  "parentOptionId": "30f76327-c017-46c9-92ec-ca5239e2a735"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0fcd4f3e-d560-47d9-af63-ac3b54d580ae",
+      "label": "Internal jugular vein",
+      "type": "radio",
+      "options": [],
+      "subFeatures": [
+        {
+          "id": "92ef1f9e-3869-42fb-a80e-2018c337b6d7",
+          "label": "Right",
+          "type": "select",
+          "parentId": "9cee09e3-4ca4-441e-bc77-029ea394c1f3",
+          "options": [
+            {
+              "id": "40fcc0b4-eb15-408d-bcb3-be4e744ee5d4",
+              "label": "Unremarkable",
+              "value": "unremarkable",
+              "stageTag": ""
+            },
+            {
+              "id": "40d8bdda-7421-4e5a-866e-023e5144318d",
+              "label": "Remarkable",
+              "value": "remarkable",
+              "stageTag": "",
+              "subFeatures": [
+                {
+                  "id": "708a4952-87ab-430d-a9be-90fe932bf018",
+                  "label": "Tumor contact noted",
+                  "type": "text",
+                  "parentId": "92ef1f9e-3869-42fb-a80e-2018c337b6d7",
+                  "parentOptionId": "40d8bdda-7421-4e5a-866e-023e5144318d"
+                },
+                {
+                  "id": "997b21a3-b9cb-46a7-849b-f8a61236e9e5",
+                  "label": "Tumor thrombus seen",
+                  "type": "text",
+                  "parentId": "92ef1f9e-3869-42fb-a80e-2018c337b6d7",
+                  "parentOptionId": "40d8bdda-7421-4e5a-866e-023e5144318d"
+                },
+                {
+                  "id": "0a5b8cbd-19e7-4f10-9358-6ab37eef5c68",
+                  "label": "Metastatic nodal contact seen",
+                  "type": "text",
+                  "parentId": "92ef1f9e-3869-42fb-a80e-2018c337b6d7",
+                  "parentOptionId": "40d8bdda-7421-4e5a-866e-023e5144318d"
+                },
+                {
+                  "id": "74355152-11d5-4679-9881-d50bf579ee4c",
+                  "label": "Luminal stenosis",
+                  "type": "text",
+                  "parentId": "92ef1f9e-3869-42fb-a80e-2018c337b6d7",
+                  "parentOptionId": "40d8bdda-7421-4e5a-866e-023e5144318d"
+                }
+              ]
+            }
+          ],
+          "subFeatures": []
+        },
+        {
+          "id": "ba1d8998-5e85-4137-9355-625870f0d201",
+          "label": "Left",
+          "type": "radio",
+          "parentId": "9cee09e3-4ca4-441e-bc77-029ea394c1f3",
+          "subFeatures": [],
+          "options": [
+            {
+              "id": "e38d1a05-ea31-480e-9cab-4bb696ac963f",
+              "label": "Unremarkable",
+              "value": "unremarkable",
+              "stageTag": ""
+            },
+            {
+              "id": "a92a0dd1-318d-4b69-ab09-d20dee9f442b",
+              "label": "Remarkable",
+              "value": "remarkable",
+              "stageTag": "",
+              "subFeatures": [
+                {
+                  "id": "a3b49328-6627-4382-ace1-2983ce3781d1",
+                  "label": "Tumor contact seen",
+                  "type": "text",
+                  "parentId": "ba1d8998-5e85-4137-9355-625870f0d201",
+                  "parentOptionId": "a92a0dd1-318d-4b69-ab09-d20dee9f442b"
+                },
+                {
+                  "id": "e44ca194-9776-4afc-a619-70816a95f922",
+                  "label": "Tumor thrombus seen",
+                  "type": "text",
+                  "parentId": "ba1d8998-5e85-4137-9355-625870f0d201",
+                  "parentOptionId": "a92a0dd1-318d-4b69-ab09-d20dee9f442b"
+                },
+                {
+                  "id": "bacbffb5-988c-4331-a23c-7dab31c73e6c",
+                  "label": "Metastatic nodal contact noted",
+                  "type": "text",
+                  "parentId": "ba1d8998-5e85-4137-9355-625870f0d201",
+                  "parentOptionId": "a92a0dd1-318d-4b69-ab09-d20dee9f442b"
+                },
+                {
+                  "id": "69de31c6-80d7-45cc-8a07-9251dc66dd6a",
+                  "label": "Luminal stenosis",
+                  "type": "text",
+                  "parentId": "ba1d8998-5e85-4137-9355-625870f0d201",
+                  "parentOptionId": "a92a0dd1-318d-4b69-ab09-d20dee9f442b"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mainCategory": "Oncology",
+  "subCategory": "Head & Neck",
+  "parentModuleId": "eb21d399-9083-4116-ac77-78fe1bee22d9",
+  "tabOrder": 5
+}
